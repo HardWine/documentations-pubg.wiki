@@ -1,3 +1,6 @@
+# Init
+***
+
 ### AddAdminIterator(playerid)
 	Описание:
 	    Добавляет ID игрока в итератор Admin
