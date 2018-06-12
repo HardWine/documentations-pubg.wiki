@@ -1,3 +1,32 @@
+### AddAdminIterator(playerid)
+	Описание:
+	    Добавляет ID игрока в итератор Admin
+	    (foreach(new i:Admin))
+        
+	Параметры:
+	    <int:playerid> - ID игрока
+
+### RemoveAdminIterator(playerid)
+	Описание:
+	    Удаляет игрока из итератора Admin
+        
+	Параметры:
+	    <int:playerid> - ID игрока
+
+### ResetPlayerAdmin(playerid) 
+	Описание:
+	    Cбрасывает у игрока админ-права
+        
+	Параметры:
+	    <int:playerid> - ID игрока
+
+	Автовызываемая функция:
+	    RemoveAdminIterator(playerid)
+
+	Автовызов:
+	    OnPlayerConnect(playerid)
+	    OnPlayerDisconnect(playerid)
+
 ### IsPlayerAdminFromName(name[])
 	Описание:
 	    Проверяет является ли указанной игрок (по нику) администратором
